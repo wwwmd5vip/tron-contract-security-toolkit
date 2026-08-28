@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TRON 合约审计 / 链上工具服务</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
+         background:#0b0d12; color:#d7dce5; padding:32px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { font-size:22px; color:#fff; margin:0 0 4px; }
+  .sub { color:#8b94a7; margin:0 0 24px; }
+  .card { background:#12151d; border:1px solid #232838; border-radius:10px; padding:18px 20px; margin:14px 0; }
+  h2 { font-size:15px; color:#7aa2ff; margin:0 0 10px; letter-spacing:.5px; }
+  ul { margin:0; padding-left:18px; } li { margin:4px 0; }
+  .addr { display:flex; align-items:center; gap:10px; background:#0b0d12; border:1px solid #2a3050;
+          border-radius:8px; padding:12px 14px; font-size:14px; word-break:break-all; }
+  .addr code { color:#9fe6a0; }
+  button { background:#7aa2ff; color:#0b0d12; border:0; border-radius:6px; padding:8px 14px;
+           font-weight:600; cursor:pointer; }
+  button:active { transform:translateY(1px); }
+  .pay { color:#9fe6a0; }
+  table { width:100%; border-collapse:collapse; } td { padding:6px 4px; border-bottom:1px solid #1c2030; }
+  td:first-child { color:#8b94a7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>TRON 智能合约安全审计 + 链上工具</h1>
+  <p class="sub">只读探针 / 监控脚本 / 赏金协同 · 交付可复现 · 不碰私钥</p>
+
+  <div class="card">
+    <h2>收款钱包（TRON / TRC20）</h2>
+    <div class="addr">
+      <code id="addr">TDryCuPqRtCx9QFFqAM8cwKBYbN1234567</code>
+      <button onclick="copy()">复制</button>
+    </div>
+    <p class="pay" style="margin:8px 0 0">支持：USDT · USDD · TRX</p>
+  </div>
+
+  <div class="card">
+    <h2>交付内容</h2>
+    <ul>
+      <li>合约安全审计（重入 / 溢出 / 越权 / 预言机 / 清算 / 代理）</li>
+      <li>TRON dApp 链上探针与监控（TronGrid，只读）</li>
+      <li>赏金协同：发现 → PoC → 报告（Immunefi / SRC）</li>
+      <li>定制脚本与状态面板</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>定价</h2>
+    <table>
+      <tr><td>快速审计（单合约 ≤500 行）</td><td>500 USDT 起</td></tr>
+      <tr><td>完整审计（协议级）</td><td>面议</td></tr>
+      <tr><td>脚本 / 工具</td><td>200 USDT 起</td></tr>
+      <tr><td>赏金分成（发放后）</td><td>30%</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>怎么开始</h2>
+    <p style="margin:0">发合约地址或需求 → 24h 内回方案与报价 → 确认开工 → 款到上方钱包。</p>
+  </div>
+</div>
+<script>
+  function copy(){ const t=document.getElementById('addr').textContent;
+    navigator.clipboard.writeText(t).then(()=>alert('已复制钱包地址')); }
+</script>
+</body>
+</html>
